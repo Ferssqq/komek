@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#f8f6ff">
+<meta name="description" content="KÓMEK студиясында қазақша 2D және 3D анимация жаса.">
+<title>KÓMEK · Анимация студиясы</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%232b204e'/%3E%3Ctext x='32' y='45' font-size='34' text-anchor='middle' fill='white'%3E%E2%9C%A6%3C/text%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Негізгі мазмұнға өту</a>
+<header class="top">
+  <button class="logo" data-go="home" aria-label="KÓMEK — Басты бет"><span class="mark">✦</span>KÓMEK Animation</button>
+  <div id="step" class="pill step" hidden></div>
+  <div class="tagline" id="tagline">♥ Сенің идеяң, сенің анимацияң</div>
+  <button class="btn outline round" data-go="settings" aria-label="Қолжетімділік баптаулары">⚙ Баптаулар</button><button class="btn outline round" id="voiceBtn" aria-pressed="true">🔊 Дыбыс көмегі</button>
+</header>
+
+<main id="main" tabindex="-1">
+<!-- 1. HOME -->
+<section id="home" class="screen active">
+  <div class="home-grid">
+    <div class="home-left">
+      <span class="studio-kicker"><span aria-hidden="true"></span> KÓMEK ШЫҒАРМАШЫЛЫҚ СТУДИЯСЫ</span>
+      <h1>Идеяңа<br><span class="blue">жан бітір.</span></h1>
+      <p class="muted">Бір сөйлем жаз, кейіпкеріңді таңда және өз анимацияңды жаса. Бәрі қазақша, өзіңе ыңғайлы қарқынмен.</p>
+      <div class="studio-actions">
+        <button class="btn primary big" data-go="type"><span aria-hidden="true">✦</span> Анимация жасау </button>
+        <button class="btn outline big" data-go="projects">Менің жобаларым</button>
+      </div>
+      <ul class="studio-features" aria-label="Студия мүмкіндіктері"><li>2D және 3D</li><li>Дауыс көмегі</li><li>Өз қарқыныңмен</li></ul>
+    </div>
+    <figure class="studio-preview" aria-label="Ғарыштағы робот көрінісінің мысалы">
+      <div class="preview-header"><span><i></i> КӨРІНІС ҮЛГІСІ</span></div>
+      <div class="studio-art" aria-hidden="true">
+        <svg viewBox="0 0 520 344" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <linearGradient id="studio-sky" x2="1" y2="1"><stop stop-color="#17192f"/><stop offset="1" stop-color="#34265b"/></linearGradient>
+            <linearGradient id="studio-planet" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f5d093"/><stop offset="1" stop-color="#da7bbb"/></linearGradient>
+            <linearGradient id="studio-robot" x2="1" y2="1"><stop stop-color="#f0e4ff"/><stop offset="1" stop-color="#ab93fd"/></linearGradient>
+            <pattern id="studio-grid" width="29" height="29" patternUnits="userSpaceOnUse"><path d="M29 0H0V29" fill="none" stroke="#dfd3ff" opacity=".12"/></pattern>
+          </defs>
+          <rect width="520" height="344" fill="url(#studio-sky)"/><rect width="520" height="344" fill="url(#studio-grid)"/>
+          <g fill="#e9dbff" opacity=".85"><circle cx="52" cy="73" r="2"/><circle cx="119" cy="105" r="3"/><circle cx="190" cy="43" r="2"/><circle cx="362" cy="72" r="2"/><circle cx="468" cy="158" r="2"/><circle cx="407" cy="213" r="3"/><circle cx="78" cy="192" r="2"/><circle cx="464" cy="269" r="2"/><path d="M111 40v18m-9-9h18M440 49v18m-9-9h18M344 166v14m-7-7h14" stroke="#e9dbff" stroke-width="2" stroke-linecap="round"/></g>
+          <circle cx="385" cy="111" r="46" fill="url(#studio-planet)"/><ellipse cx="385" cy="111" rx="69" ry="12" transform="rotate(-22 385 111)" fill="none" stroke="#f2b7dd" stroke-width="3"/>
+          <path d="M0 283Q128 226 260 275T520 253V344H0Z" fill="#4b397a"/><path d="M0 319Q120 276 268 302T520 287V344H0Z" fill="#6d51a6"/>
+          <ellipse cx="239" cy="285" rx="83" ry="13" fill="#191a35" opacity=".55"/>
+          <g class="studio-robot" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M222 239v28m46-28v28" stroke="#281f48" stroke-width="16"/>
+            <path d="M206 272h23m35 0h23" stroke="#d7c6ff" stroke-width="12"/>
+            <path d="M195 198l-23 22m120-19 24-26 19 7" stroke="#c8bcff" stroke-width="13"/>
+            <rect x="197" y="180" width="95" height="66" rx="19" fill="url(#studio-robot)" stroke="#281f48" stroke-width="5"/>
+            <rect x="223" y="201" width="42" height="23" rx="8" fill="#2d2446"/><path d="M228 212h9l4-5 6 11 5-6h8" fill="none" stroke="#b7f0d7" stroke-width="2"/>
+            <path d="M244 118v-19" stroke="#d7c6ff" stroke-width="5"/><circle cx="244" cy="94" r="8" fill="#f5d093"/>
+            <rect x="181" y="120" width="127" height="67" rx="27" fill="url(#studio-robot)" stroke="#281f48" stroke-width="5"/>
+            <rect x="196" y="132" width="97" height="42" rx="18" fill="#2d2446"/><circle cx="224" cy="151" r="6" fill="#c8fbe1"/><circle cx="265" cy="151" r="6" fill="#c8fbe1"/><path d="M238 158q7 6 14 0" fill="none" stroke="#c8fbe1" stroke-width="2"/>
+          </g>
+        </svg>
+      </div>
+      <figcaption class="preview-caption"><span><strong>Ғарыштағы робот</strong><small>Кейіпкер · Әрекет · Орта</small></span><span class="preview-format">2D / 3D</span></figcaption>
+    </figure>
+  </div>
+  <div class="studio-starters" aria-label="Дайын идеялар">
+    <div><b>Неден бастаймын?</b><small>Дайын идеяны таңдап көр</small></div>
+    <button class="studio-example" data-example="Мысық саябақта серуендейді."><span aria-hidden="true">🐱</span> Мысық серуендейді</button>
+    <button class="studio-example" data-example="Ит бөлмеде қол бұлғайды."><span aria-hidden="true">🐶</span> Ит қол бұлғайды</button>
+    <button class="studio-example" data-example="3D көлік ғарышта жүреді."><span aria-hidden="true">🚗</span> Ғарыштағы көлік</button>
+  </div>
+</section>
+
+<!-- 2. TYPE -->
+<section id="type" class="screen">
+  <h2 class="center">Не жасағың келеді?</h2>
+  <p class="center muted">Анимация түрін таңда</p>
+  <div class="two">
+    <button class="card choice sel" data-type="2D">
+      <div class="thumb t2d"><span>🐱</span><span>🚗</span></div>
+      <div class="row"><span class="ico blue solid">🎨</span><span><b>2D Анимация</b><small>Қарапайым 2D кейіпкерлер</small></span><span class="check">✓</span></div>
+    </button>
+    <button class="card choice" data-type="3D">
+      <div class="thumb t3d"><span>🐶</span><span>🌲</span></div>
+      <div class="row"><span class="ico blue">🧊</span><span><b>3D Анимация</b><small>Көлемді кейіпкер және бұрылатын көрініс</small></span><span class="check">✓</span></div>
+    </button>
+  </div>
+  <div class="bar">
+    <button class="btn outline" data-go="home">Артқа</button>
+    <span class="ok" id="typeMsg">✓ 2D Анимация таңдалды</span>
+    <button class="btn primary" data-go="compose">Ары қарай</button>
+  </div>
+</section>
+
+<!-- 3. COMPOSE -->
+<section id="compose" class="screen">
+  <h2>Анимацияны құрастыр</h2>
+  <p class="muted">Бір сөйлемнен өз анимацияңды жаса</p>
+  <div class="card panel prompt-panel">
+    <label for="prompt"><b>Кейіпкерің мен оның әрекетін жаз</b></label>
+    <p class="muted hint" id="promptHint">Мысалы: «Қоян секіреді», «Робот билейді», «Айдаһар ұшады». Кейіпкерді, әрекетті және ортаны өзгерте аласың.</p>
+    <textarea id="prompt" rows="3" maxlength="500" aria-describedby="promptHint" placeholder="Менің идеям..."></textarea>
+    <div class="prompt-tools"><button class="btn soft" id="ideaBtn" type="button">🎲 Кездейсоқ идея</button><span class="char-count" id="promptCount">0 / 500</span><span class="hint kbd">Ctrl + Enter — жасау</span></div>
+    <div class="options-row">
+      <label>Орта<select id="background"><option>Саябақ</option><option>Бөлме</option><option>Ғарыш</option></select></label>
+      <label>Ұзақтығы<select id="duration"><option value="6">6 секунд</option><option value="12" selected>12 секунд</option><option value="18">18 секунд</option></select></label>
+      <label>Жасау тәсілі<select id="engine"><option value="local">Дайын кейіпкерлермен</option></select></label>
+    </div>
+    <p id="engineStatus" class="hint">Веб-нұсқада дайын кейіпкерлер қолданылады. Жергілікті ЖИ ноутбуктағы нұсқада жұмыс істейді.</p>
+  </div>
+
+  <div class="two">
+    <div class="card panel">
+      <h3><span class="num">1</span><span>Кейіпкерді таңда<small>Бір кейіпкерді таңда</small></span></h3>
+      <div class="three" id="chars">
+        <button class="tile sel" data-v="Мысық"><em>🐱</em>Мысық<span class="check">✓</span></button>
+        <button class="tile" data-v="Ит"><em>🐶</em>Ит<span class="check">✓</span></button>
+        <button class="tile" data-v="Көлік"><em>🚗</em>Көлік<span class="check">✓</span></button>
+      </div>
+    </div>
+    <div class="card panel">
+      <h3><span class="num">2</span><span>Әрекетті таңда<small>Не істейтінін көрсет</small></span></h3>
+      <div class="three" id="acts">
+        <button class="tile sel" data-v="Жүру"><em>👣</em>Жүру<span class="check">✓</span></button>
+        <button class="tile" data-v="Қол бұлғау"><em>👋</em>Қол бұлғау<span class="check">✓</span></button>
+        <button class="tile" data-v="Күлу"><em>😊</em>Күлу<span class="check">✓</span></button>
+      </div>
+    </div>
+  </div>
+  <div class="two">
+    <button class="card link mic" id="micBtn"><span class="ico purple">🎤</span><span><b>Дауыспен айту</b><small>Қаласаң, ойыңды айтып бер</small></span></button>
+    <div class="card progress" id="progress" hidden><div class="prow"><span>✦ Анимация құрастырылуда...</span><button id="cancelMake" class="btn outline">Бас тарту</button><b id="pct" hidden></b></div><div class="track"><div id="fill"></div></div></div>
+    <div class="card progress idle" id="idle"><div class="prow"><span>✦ Дайын болғанда «Анимация жасау» бас</span></div></div>
+  </div>
+  <div class="ok wide" id="pick"><span>✓ Мысық · Жүру</span><small>Таңдауды кез келген уақытта өзгерте аласың</small></div>
+  <div class="bar">
+    <button class="btn outline" data-go="type">Артқа</button>
+    <button class="btn primary" id="makeBtn">✨ Анимация жасау</button>
+  </div>
+</section>
+
+<!-- 4. RESULT -->
+<section id="result" class="screen">
+  <div class="res-head"><div><h2>Сенің анимацияң дайын!</h2><p class="muted" id="resSub">Мысық серуендеп жүр</p></div><span class="pill green" id="savedPill">✓ Сақталды</span></div>
+  <div class="player">
+    <div class="scene" id="scene"></div>
+    <span class="pill dark" id="state">● Ойнатылуда</span>
+    <button class="playbtn" id="ppBtn" aria-label="Ойнату / Тоқтату">❚❚</button>
+    <div class="ctrl"><span id="t0">0:00</span><input id="seek" type="range" min="0" max="12" value="0" step="0.1" aria-label="Анимация уақыты"><span id="totalTime">0:12</span></div>
+  </div>
+  <div class="view-tools"><label id="angleLabel" hidden>3D көрінісін бұру <input id="angle" type="range" min="-180" max="180" value="0" step="5"></label><button class="btn soft" id="readResult">🔊 Сипаттаманы тыңдау</button><span id="resultSource" class="hint"></span></div>
+  <div class="grid2">
+    <button class="btn primary" id="watch">▶ Қарау</button>
+    <button class="btn soft green" id="saveRes">💾 Сақтау</button>
+    <button class="btn soft" id="download">⬇ Анимацияны жүктеу</button>
+    <button class="btn soft" id="exportProject">Жоба файлын жүктеу</button>
+    <button class="btn soft" id="redo">↻ Қайта жасау</button>
+    <button class="btn outline" data-go="compose">Артқа</button>
+  </div>
+</section>
+
+<!-- 5. SETTINGS -->
+<section id="settings" class="screen">
+  <div class="res-head"><div><h2>Баптаулар</h2><p class="muted">Өзіңе ыңғайлы етіп таңда</p></div><span class="pill green" id="setPill">✓ Баптаулар сақталды</span></div>
+  <div class="three sw">
+    <div class="card toggle on" data-k="sound"><span class="ico blue">🔊</span><span><b>Дыбыс көмегі</b><small>Батырмалар мен хабарларды тыңдау</small></span><button class="switch" role="switch" aria-checked="true"><i></i></button><em>Қосулы</em></div>
+    <div class="card toggle on" data-k="voice"><span class="ico green">🎤</span><span><b>Дауыстық көмек</b><small>Дауыспен таңдау және айту</small></span><button class="switch" role="switch" aria-checked="true"><i></i></button><em>Қосулы</em></div>
+    <div class="card toggle" data-k="calm"><span class="ico purple">⏸</span><span><b>Анимацияны азайту</b><small>Қозғалысты жай әрі тыныш көрсету</small></span><button class="switch" role="switch" aria-checked="false"><i></i></button><em>Өшірулі</em></div>
+  </div>
+  <div class="card panel">
+    <div class="prow"><div><h3 class="plain">Анимация жылдамдығы<small>Көруге ыңғайлы жылдамдықты таңда</small></h3></div><span class="pill blue-soft" id="speedPill">Қалыпты</span></div>
+    <div class="three" id="speeds">
+      <button class="speed" data-v="0.5" data-n="Баяу">🐌 Баяу</button>
+      <button class="speed sel" data-v="1" data-n="Қалыпты">▷ Қалыпты ✓</button>
+      <button class="speed" data-v="2" data-n="Жылдам">🐇 Жылдам</button>
+    </div>
+  </div>
+  <div class="three sw extras"><div class="card toggle" data-k="contrast"><span class="ico blue">◐</span><span><b>Жоғары контраст</b><small>Мәтін мен батырмалар анық көрінеді</small></span><button class="switch" role="switch" aria-label="Жоғары контраст" aria-checked="false"><i></i></button><em>Өшірулі</em></div><div class="card toggle" data-k="large"><span class="ico blue">Aа</span><span><b>Ірі мәтін</b><small>Мәтін өлшемін үлкейту</small></span><button class="switch" role="switch" aria-label="Ірі мәтін" aria-checked="false"><i></i></button><em>Өшірулі</em></div><div class="card toggle" data-k="simple"><span class="ico blue">◎</span><span><b>Зейін режимі</b><small>Артық безендіруді жасыру</small></span><button class="switch" role="switch" aria-label="Зейін режимі" aria-checked="false"><i></i></button><em>Өшірулі</em></div><div class="card toggle" data-k="guard"><span class="ico blue">✓</span><span><b>Қайта басудан қорғау</b><small>Кездейсоқ қос басуды елемеу</small></span><button class="switch" role="switch" aria-label="Қайта басудан қорғау" aria-checked="false"><i></i></button><em>Өшірулі</em></div><div class="card toggle" data-k="scan"><span class="ico blue">⌨</span><span><b>Бір пернемен басқару</b><small>Белгіленген батырманы Enter арқылы таңдау</small></span><button class="switch" role="switch" aria-label="Бір пернемен басқару" aria-checked="false"><i></i></button><em>Өшірулі</em></div></div><div class="card panel"><label for="scanDelay">Бір пернемен басқару аралығы</label><select id="scanDelay"><option value="2000">2 секунд</option><option value="3500" selected>3,5 секунд</option><option value="5000">5 секунд</option></select><p class="hint">Белгі батырмалар арасында өзі ауысады. Enter — таңдау, Esc — сканерлеуді өшіру. Мәтін жазғанда сканерлеу тоқтайды.</p></div>
+  <div class="ok wide">🛡 Бұл баптаулар келесі анимацияларда да қолданылады</div>
+  <div class="bar"><button class="btn outline" data-go="home">Артқа</button><button class="btn primary" id="saveSet">💾 Сақтау</button></div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="screen">
+  <h2>Менің жобаларым</h2><p class="muted">Сақталған анимацияларды аш</p>
+  <div class="options-row"><label>Жобаны іздеу<input id="search" type="search" placeholder="Атауы немесе кейіпкері"></label><button class="btn outline" id="importProject">Жоба файлын ашу</button><input type="file" id="importFile" accept=".json,application/json" hidden></div><p class="hint">Жобалар осы браузерде сақталады. Басқа құрылғыға көшіру үшін жоба файлын жүкте.</p><div class="three" id="plist"></div>
+  <p class="muted" id="empty">Әзірге ештеңе жоқ. «Анимация жасау» батырмасын бас.</p>
+  <div class="bar"><button class="btn outline" data-go="home">Артқа</button><button class="btn primary" data-go="type">✦ Анимация жасау</button></div>
+</section>
+</main>
+<div id="notice" role="status" aria-live="polite" class="notice" hidden></div>
+<footer>KÓMEK · Шығармашылық әркімге қолжетімді <a href="GUIDE.html" target="_blank" rel="noopener">СӨЖ 2 · Нұсқаулық және құжаттама</a></footer>
+<nav class="mobile-nav" aria-label="Негізгі навигация"><button data-go="home">⌂<span>Басты бет</span></button><button data-go="type">✦<span>Жасау</span></button><button data-go="projects">▧<span>Жобалар</span></button><button data-go="settings">⚙<span>Баптаулар</span></button></nav>
+<!-- HELP / FAQ -->
+<button class="help-fab" id="helpBtn" type="button" aria-haspopup="dialog" aria-controls="helpPanel" aria-expanded="false"><span aria-hidden="true">❓</span> Көмек</button>
+<div class="help-overlay" id="helpOverlay" hidden></div>
+<aside class="help-panel" id="helpPanel" role="dialog" aria-modal="true" aria-labelledby="helpTitle" hidden>
+  <div class="help-head">
+    <div><h2 id="helpTitle">Көмек</h2><p class="muted">Жиі қойылатын сұрақтар. Қажетін бас.</p></div>
+    <button class="btn outline help-close" id="helpClose" type="button" aria-label="Көмекті жабу">✕ Жабу</button>
+  </div>
+  <div class="faq" id="faq">
+    <details class="faq-item">
+      <summary>Анимацияны қалай жасаймын?</summary>
+      <p>Басты беттегі «Анимация жасау» батырмасын бас. Сосын 2D немесе 3D таңда, кейіпкер мен әрекетті таңда да, соңында «Анимация жасау» батырмасын бас. Жұмыс 3 қадамнан тұрады.</p>
+      <button class="btn soft listen" type="button" data-say="Басты беттегі «Анимация жасау» батырмасын бас. Сосын 2D немесе 3D таңда, кейіпкер мен әрекетті таңда да, соңында «Анимация жасау» батырмасын бас. Жұмыс 3 қадамнан тұрады.">🔊 Тыңдау</button>
+    </details>
+    <details class="faq-item">
+      <summary>Дауыспен қалай айтамын?</summary>
+      <p>«Дауыспен айту» батырмасын бас да, мысалы: «мысық жүр» деп айт. Бұл Chrome браузерінде жақсы жұмыс істейді. Батырма көрінбесе, Баптаулардан «Дауыстық көмекті» қос.</p>
+      <button class="btn soft listen" type="button" data-say="«Дауыспен айту» батырмасын бас да, мысалы: «мысық жүр» деп айт. Бұл Chrome браузерінде жақсы жұмыс істейді. Батырма көрінбесе, Баптаулардан «Дауыстық көмекті» қос.">🔊 Тыңдау</button>
+    </details>
+    <details class="faq-item">
+      <summary>Дыбыс шықпайды. Не істеймін?</summary>
+      <p>Жоғарғы оң жақтағы «Дыбыс көмегі» батырмасын бас, немесе Баптауларға кіріп дыбысты қос. Құрылғыңның дыбысы да қосулы екенін тексер.</p>
+      <button class="btn soft listen" type="button" data-say="Жоғарғы оң жақтағы «Дыбыс көмегі» батырмасын бас, немесе Баптауларға кіріп дыбысты қос. Құрылғыңның дыбысы да қосулы екенін тексер.">🔊 Тыңдау</button>
+    </details>
+    <details class="faq-item">
+      <summary>Қозғалыс тым жылдам немесе көзге ауыр.</summary>
+      <p>Баптауларға кір. «Анимацияны азайту» қосқышын қос, жылдамдықты «Баяу» етіп таңда да, «Сақтау» бас. Бұл баптаулар келесі анимацияларда да қалады.</p>
+      <button class="btn soft listen" type="button" data-say="Баптауларға кір. «Анимацияны азайту» қосқышын қос, жылдамдықты «Баяу» етіп таңда да, «Сақтау» бас. Бұл баптаулар келесі анимацияларда да қалады.">🔊 Тыңдау</button>
+    </details>
+    <details class="faq-item">
+      <summary>Анимацияны қалай сақтаймын, қайдан табамын?</summary>
+      <p>Анимация дайын болғанда «Сақтау» батырмасын бас. Кейін оны басты беттегі «Менің жобаларым» бөлімінен таба аласың. Жобалар осы құрылғыдағы браузерде сақталады.</p>
+      <button class="btn soft listen" type="button" data-say="Анимация дайын болғанда «Сақтау» батырмасын бас. Кейін оны басты беттегі «Менің жобаларым» бөлімінен таба аласың. Жобалар осы құрылғыдағы браузерде сақталады.">🔊 Тыңдау</button>
+    </details>
+    <details class="faq-item">
+      <summary>Қателесіп таңдасам не болады?</summary>
+      <p>Уайымдама. «Артқа» батырмасын басып, таңдауды кез келген уақытта өзгерте аласың. Анимация ұнамаса, «Қайта жасау» батырмасын бас.</p>
+      <button class="btn soft listen" type="button" data-say="Уайымдама. «Артқа» батырмасын басып, таңдауды кез келген уақытта өзгерте аласың. Анимация ұнамаса, «Қайта жасау» батырмасын бас.">🔊 Тыңдау</button>
+    </details>
+    <details class="faq-item">
+      <summary>Тінтуірсіз, пернетақтамен басқаруға бола ма?</summary>
+      <p>Иә. Tab пернесі келесі батырмаға өтеді, Shift+Tab алдыңғыға қайтарады. Enter немесе Space таңдауды растайды. Көмек терезесін Esc пернесімен жабуға болады.</p>
+      <button class="btn soft listen" type="button" data-say="Иә. Tab пернесі келесі батырмаға өтеді, Shift+Tab алдыңғыға қайтарады. Enter немесе Space таңдауды растайды. Көмек терезесін Esc пернесімен жабуға болады.">🔊 Тыңдау</button>
+    </details>
+  </div>
+</aside>
+<script src="engine.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
+
